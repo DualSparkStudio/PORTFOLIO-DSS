@@ -26,10 +26,10 @@ interface FormState {
 type FieldErrors = Partial<Record<keyof FormState, string>>;
 
 const BUDGET_OPTIONS = [
-  "Under $1,500 / ₹1.2L",
-  "$1,500 – $3,500 / ₹1.2L – ₹3L",
-  "$3,500 – $7,500 / ₹3L – ₹6L",
-  "$7,500+ / Enterprise Scope",
+  "₹40,000 – ₹75,000 ($500 – $900)",
+  "₹75,000 – ₹1,50,000 ($900 – $1,800)",
+  "₹1,50,000 – ₹3,50,000 ($1,800 – $4,200)",
+  "₹3,50,000+ ($4,200+ / Enterprise Scope)",
   "Not sure yet — Let's discuss",
 ];
 
@@ -37,7 +37,7 @@ const INITIAL_FORM: FormState = {
   name: "",
   email: "",
   company: "",
-  budget: BUDGET_OPTIONS[1],
+  budget: BUDGET_OPTIONS[0],
   details: "",
 };
 
