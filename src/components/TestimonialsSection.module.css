@@ -1,0 +1,131 @@
+.section {
+  padding-block: var(--section-pad);
+  background-color: var(--espresso);
+  color: var(--coconut-white);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.topRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.75rem;
+}
+
+.heading {
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  color: var(--coconut-white);
+  margin-top: 0.75rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.arrowBtn {
+  width: 2.85rem;
+  height: 2.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(217, 198, 174, 0.35);
+  color: var(--coconut-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.arrowBtn:hover {
+  background-color: var(--coconut-white);
+  color: var(--deep-dark);
+  border-color: var(--coconut-white);
+}
+
+.card {
+  background-color: var(--deep-dark);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 5vw, 3.75rem);
+}
+
+.templateBanner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(217, 198, 174, 0.32);
+  background-color: rgba(161, 123, 92, 0.14);
+  color: var(--warm-beige);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.75rem;
+}
+
+.quote {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.45rem, 2.7vw, 2.25rem);
+  line-height: 1.38;
+  color: var(--coconut-white);
+  max-width: 44ch;
+  margin-bottom: 2.25rem;
+}
+
+.footerRow {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dark);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.authorName {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--coconut-white);
+}
+
+.authorMeta {
+  font-size: 0.88rem;
+  color: var(--warm-beige);
+  margin-top: 0.2rem;
+}
+
+.projectPill {
+  padding: 0.42rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-dark);
+  font-size: 0.8rem;
+  color: var(--warm-beige);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 1.75rem;
+}
+
+.dotBtn {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(217, 198, 174, 0.3);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.dotBtnActive {
+  width: 2rem;
+  background-color: var(--warm-beige);
+}
