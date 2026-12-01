@@ -141,6 +141,11 @@ export function Header() {
             </nav>
 
             <div className={styles.drawerFooter}>
+              {SITE_CONFIG.phoneNumbers.map((phone) => (
+                <a key={phone.tel} href={phone.tel}>
+                  Call: {phone.display}
+                </a>
+              ))}
               <a href={`mailto:${SITE_CONFIG.email}`}>{SITE_CONFIG.email}</a>
               <a
                 href={SITE_CONFIG.whatsappUrl}
@@ -148,6 +153,13 @@ export function Header() {
                 rel="noopener noreferrer"
               >
                 WhatsApp: {SITE_CONFIG.whatsappDisplay}
+              </a>
+              <a
+                href={SITE_CONFIG.website}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {SITE_CONFIG.website}
               </a>
             </div>
           </motion.div>

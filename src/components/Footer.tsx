@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site";
 import { SERVICES } from "@/data/agency";
 import { BrandMark } from "./BrandMark";
@@ -22,6 +22,16 @@ export function Footer() {
               Custom website development and full-stack web application agency
               serving international businesses, hospitality brands, ecommerce
               labels, and growing startups.
+            </p>
+            <p
+              style={{
+                fontSize: "0.85rem",
+                color: "var(--warm-beige)",
+                fontWeight: 500,
+              }}
+            >
+              Co-Founders:{" "}
+              {SITE_CONFIG.coFounders.map((f) => f.name).join(" & ")}
             </p>
           </div>
 
@@ -64,6 +74,14 @@ export function Footer() {
           <div>
             <h2 className={styles.colHeading}>Contact</h2>
             <ul className={styles.linkList}>
+              {SITE_CONFIG.phoneNumbers.map((phone) => (
+                <li key={phone.tel}>
+                  <a href={phone.tel} className={styles.link}>
+                    <Phone size={15} aria-hidden="true" />
+                    <span>Call: {phone.display}</span>
+                  </a>
+                </li>
+              ))}
               <li>
                 <a href={`mailto:${SITE_CONFIG.email}`} className={styles.link}>
                   <Mail size={15} aria-hidden="true" />
@@ -78,7 +96,7 @@ export function Footer() {
                   className={styles.link}
                 >
                   <MessageCircle size={15} aria-hidden="true" />
-                  <span>{SITE_CONFIG.whatsappDisplay}</span>
+                  <span>WhatsApp: {SITE_CONFIG.whatsappDisplay}</span>
                 </a>
               </li>
               <li>
@@ -88,7 +106,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className={styles.link}
                 >
-                  <span>{SITE_CONFIG.domain}</span>
+                  <span>{SITE_CONFIG.website}</span>
                   <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
               </li>

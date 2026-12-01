@@ -18,8 +18,13 @@ export default function HomePage() {
     description: SITE_CONFIG.description,
     url: SITE_CONFIG.website,
     email: SITE_CONFIG.email,
-    telephone: SITE_CONFIG.whatsappDisplay,
+    telephone: SITE_CONFIG.phoneNumbers.map((p) => p.display),
     slogan: SITE_CONFIG.tagline,
+    founder: SITE_CONFIG.coFounders.map((person) => ({
+      "@type": "Person",
+      name: person.name,
+      jobTitle: person.role,
+    })),
     serviceType: [
       "Business Website Development",
       "Ecommerce Development",

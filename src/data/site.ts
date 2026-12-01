@@ -10,9 +10,14 @@ export const SITE_CONFIG = {
     "https://wa.me/917057150584?text=Hello%20DualSpark%20Studio%2C%20I%20would%20like%20to%20discuss%20a%20web%20development%20project.",
   phoneNumbers: [
     {
-      label: "Direct Call & WhatsApp",
+      label: "Primary Contact & WhatsApp",
       display: "+91 7057150584",
       tel: "tel:+917057150584",
+    },
+    {
+      label: "Secondary Contact",
+      display: "+91 9270269875",
+      tel: "tel:+919270269875",
     },
   ],
   coFounders: [
